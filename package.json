@@ -1,0 +1,21 @@
+{
+  "name": "transform-naming-convention",
+  "version": "1.0.0",
+  "main": "index.js",
+  "devDependencies": {
+    "@types/lodash": "^4.17.20",
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "lodash": "^4.17.21",
+    "ts-morph": "^26.0.0"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
